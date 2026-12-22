@@ -1,0 +1,19 @@
+{
+  "training_only": true,
+  "min_order_uah": 1200,
+  "packages": [
+    {
+      "name": "Базове",
+      "from_uah_m2": 35
+    },
+    {
+      "name": "Генеральне",
+      "from_uah_m2": 65
+    },
+    {
+      "name": "Після ремонту",
+      "from_uah_m2": 90
+    }
+  ],
+  "booking_contact": null
+}
